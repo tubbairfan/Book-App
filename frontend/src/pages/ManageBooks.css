@@ -1,0 +1,98 @@
+
+.manage-posts-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff1eb, #ace0f9);
+ 
+  box-sizing: border-box;
+}
+.manage-posts-container h2 {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  color: #2c2c2c;
+  font-weight: 600;
+}
+.manage-posts-container form {
+  max-width: 500px;
+  margin: 0 auto 40px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.manage-posts-container input,
+.manage-posts-container textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.manage-posts-container textarea {
+  resize: none;
+  height: 120px;
+}
+
+.manage-posts-container button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #6c63ff;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.manage-posts-container button[type="submit"]:hover {
+  background: #5a52d6;
+}
+.manage-posts-container ul {
+  max-width: 700px;
+  margin: auto;
+  padding: 0;
+  list-style: none;
+}
+
+.manage-posts-container li {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(6px);
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+.edit-btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #43a047;
+}
+
+.delete-btn:hover {
+  background: #d32f2f;
+}
